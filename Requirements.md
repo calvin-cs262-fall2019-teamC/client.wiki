@@ -1,7 +1,6 @@
 - Usability (UX) - Human Factors, Aesthetics, Consistency, Documentation, Responsiveness
   - Have a consistent color scheme in the UI
   - Users in user testing are satisfied with UI and UX
-  - There should be no feature that is unused by all users in testing
 - Reliability - Availability (Failure Frequency (Robustness/Durability/Resilience), Failure Extent & Time-Length (Recoverability/Survivability)), Predictability (Stability), Accuracy (Frequency/Severity of Error)
   - App behavior should be consistent with user's expectations - users should be familiar with main functionality within 5 minutes with no instruction
   - App should run as normal regardless of connection to internet
