@@ -1,1 +1,2 @@
 [![User Interface Model](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/ui_diagram.png)](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/ui_diagram.png)
+See a larger version of the diagram by clicking on the image.
