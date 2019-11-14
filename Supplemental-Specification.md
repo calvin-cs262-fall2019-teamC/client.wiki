@@ -1,12 +1,12 @@
 - Usability (UX) - Human Factors, Aesthetics, Consistency, Documentation, Responsiveness
   - Have a consistent color scheme in the UI
-  - Users in user testing are satisfied with UI and UX
+  - At least two-thirds users in user testing are satisfied with look of UI and flow of UX
 - Reliability - Availability (Failure Frequency (Robustness/Durability/Resilience), Failure Extent & Time-Length (Recoverability/Survivability)), Predictability (Stability), Accuracy (Frequency/Severity of Error)
-  - App behavior should be consistent with user's expectations - users should be familiar with main functionality within 5 minutes with no instruction
+  - App behavior should be consistent with user's expectations - users should be able to perform the key user stories within 5 minutes with no instruction
   - App should run as normal regardless of connection to internet
 - Performance - Speed, Efficiency, Resource Consumption (power, ram, cache, etc.), Throughput, Capacity, Scalability
-  - App size should be less than 150MB
-  - Load times should not exceed 2-3 seconds
+  - App should easily fit on a device with moderate storage space
+  - Response times (under normal operating conditions) should not exceed 2-3 seconds
 - Supportability (Serviceability, Maintainability, Sustainability, Repair Speed) - Testability, Flexibility (Modifiability, Configurability, Adaptability, Extensibility, Modularity), Installability, Localizability
-  - App will be developed in Android
-  - App will use an SQL database
+  - App will be developed in Android native Java
+  - App will use an SQLite database
