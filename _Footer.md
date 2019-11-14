@@ -1,1 +1,0 @@
-See a larger version of the diagram by clicking on the image.
