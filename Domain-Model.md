@@ -1,0 +1,2 @@
+[![Domain Model](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/domainModel.jpeg)](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/domainModel.jpeg)
+See a larger version of the diagram by clicking on the image.
