@@ -1,2 +1,2 @@
-[![Deployment Diagram](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/deploymentDiagram.png)](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/deploymentDiagram.png)
+[![Deployment Diagram](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/deploymentDiagram.jpg)](https://github.com/calvin-cs262-fall2019-teamC/client/blob/master/deploymentDiagram.jpg)
 See a larger version of the diagram by clicking on the image.
