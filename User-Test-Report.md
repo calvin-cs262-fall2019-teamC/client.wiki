@@ -1,14 +1,14 @@
 From our User Tests we found:
 
-Discovery:
-
-Questions:
+**Questions:**
 
 Most of our testers claimed to know something about Autism, but none knew about ‘stimming’
+
 None of our testers had used an app similar to this before
+
 Users did not have coherent answers as to why they chose our app, but stakeholders or for EC
 
-Test:
+**Test:**
 
 Most of the users were in the ballpark of understanding what the main screen was for.  The terminology used did not perfectly match up - some users said the buttons looked like they would open a folder, or were ‘options’ for something.  Not totally intuitive for someone picking up the app for the first time without reading a description
 
@@ -32,7 +32,7 @@ Most users went straight to the settings page to turn off vibration. One went in
 
 All users thought it would be too annoying to always send users to the history page.  Most said it would be a good idea to prompt them to do so once, but turn off that option.
 
-Plans:
+**Plans:**
 
 If we had the time to do so, we would consider making the following changes (in no particular order):
 
