@@ -1,10 +1,15 @@
 From our User Tests we found:
+
 Discovery:
+
 Questions:
+
 Most of our testers claimed to know something about Autism, but none knew about ‘stimming’
 None of our testers had used an app similar to this before
 Users did not have coherent answers as to why they chose our app, but stakeholders or for EC
+
 Test:
+
 Most of the users were in the ballpark of understanding what the main screen was for.  The terminology used did not perfectly match up - some users said the buttons looked like they would open a folder, or were ‘options’ for something.  Not totally intuitive for someone picking up the app for the first time without reading a description
 A lot of our users had a very hard time with the information page. One user never found the information page, even after being asked 3 or 4 times. Others had to be told there was an information page.  Some were off-put by the color of the ‘i’ icon.  An interesting heuristic we found is that people thought the red ‘i’ was actually a red ‘!’ indicating to them that there was something wrong, or that the activity was not finished.  Some users did not take the time to read the information page for the fidget cube activity when they opened it, so it took them longer to finally find the information.  Some users opened each activity, not the information page. Clearly a lot of problems here.
 A third of our users did not launch breathe.  They launched sounds or couldn’t decide which activity it would be.  I think some made an educated guess that we would be going in order, and selected the first activity on the page. It was not clear that “Breathe” was the activity with the videos.  There were mixed reviews about the activity. Some liked it, others had problems with the footage.
@@ -17,6 +22,7 @@ Most users went straight to the settings page to turn off vibration. One went in
 All users thought it would be too annoying to always send users to the history page.  Most said it would be a good idea to prompt them to do so once, but turn off that option.
 
 Plans:
+
 If we had the time to do so, we would consider making the following changes (in no particular order):
 Change the activities button icon to a house
 Move the activities page button to the center of the nav bar
